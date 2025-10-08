@@ -18,24 +18,21 @@ export const Navigation = ({ activeSection, onNavigate }: NavigationProps) => {
       initial={{ opacity: 0, y: -20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6 }}
-      className="fixed top-8 left-1/2 -translate-x-1/2 z-50 bg-secondary/50 backdrop-blur-lg rounded-full px-2 py-2 border border-border"
+      className="fixed top-8 right-8 z-50 flex gap-3"
     >
-      <ul className="flex gap-2">
-        {navItems.map((item) => (
-          <li key={item.id}>
-            <button
-              onClick={() => onNavigate(item.id)}
-              className={`px-6 py-2 rounded-full text-sm font-medium transition-all duration-300 ${
-                activeSection === item.id
-                  ? "bg-primary text-primary-foreground"
-                  : "text-muted-foreground hover:text-foreground hover:bg-muted"
-              }`}
-            >
-              {item.label}
-            </button>
-          </li>
-        ))}
-      </ul>
+      {navItems.map((item) => (
+        <button
+          key={item.id}
+          onClick={() => onNavigate(item.id)}
+          className={`px-6 py-3 rounded-full text-sm font-medium transition-all duration-300 ${
+            activeSection === item.id
+              ? "bg-secondary/80 text-foreground backdrop-blur-sm"
+              : "text-muted-foreground hover:text-foreground hover:bg-secondary/40 backdrop-blur-sm"
+          }`}
+        >
+          {item.label}
+        </button>
+      ))}
     </motion.nav>
   );
 };

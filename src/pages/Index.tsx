@@ -44,8 +44,44 @@ const Index = () => {
   };
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-gradient-to-br from-[#0B1120] via-[#0f1829] to-[#1a2332]">
       <Navigation activeSection={activeSection} onNavigate={scrollToSection} />
+
+      {/* Logo - Fixed Top Left */}
+      <motion.div
+        initial={{ opacity: 0, x: -20 }}
+        animate={{ opacity: 1, x: 0 }}
+        transition={{ duration: 0.6 }}
+        className="fixed top-8 left-8 z-40"
+      >
+        <div className="w-20 h-20 relative">
+          <svg viewBox="0 0 100 100" className="w-full h-full">
+            <circle
+              cx="50"
+              cy="50"
+              r="48"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              className="text-primary"
+            />
+            <path
+              d="M 50 20 L 70 50 L 50 45 L 30 50 Z"
+              fill="currentColor"
+              className="text-foreground"
+            />
+            <text
+              x="50"
+              y="72"
+              textAnchor="middle"
+              className="text-xs font-bold fill-current"
+              style={{ fontSize: '12px' }}
+            >
+              APPEX
+            </text>
+          </svg>
+        </div>
+      </motion.div>
 
       {/* Hero Section */}
       <section id="home" className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden">
@@ -55,46 +91,11 @@ const Index = () => {
           transition={{ duration: 0.8 }}
           className="text-center z-10 px-4"
         >
-          <motion.div
-            initial={{ opacity: 0, y: -30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.3, duration: 0.6 }}
-            className="mb-8"
-          >
-            <div className="w-32 h-32 mx-auto mb-6 relative">
-              <svg viewBox="0 0 100 100" className="w-full h-full">
-                <circle
-                  cx="50"
-                  cy="50"
-                  r="48"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  className="text-primary"
-                />
-                <path
-                  d="M 50 20 L 70 50 L 50 45 L 30 50 Z"
-                  fill="currentColor"
-                  className="text-foreground"
-                />
-                <text
-                  x="50"
-                  y="72"
-                  textAnchor="middle"
-                  className="text-xs font-bold fill-current"
-                  style={{ fontSize: '12px' }}
-                >
-                  APPEX
-                </text>
-              </svg>
-            </div>
-          </motion.div>
-
-          <h1 className="text-8xl md:text-9xl font-black text-foreground mb-4 tracking-tight">
+          <h1 className="text-[12rem] md:text-[18rem] lg:text-[22rem] font-black text-foreground mb-4 tracking-tighter leading-none">
             APPEX
           </h1>
-          <p className="text-xl md:text-2xl text-muted-foreground font-light">
-            Build. Break. Reimagine.
+          <p className="text-2xl md:text-3xl text-muted-foreground font-light tracking-wide">
+            Lorem ipsum
           </p>
         </motion.div>
 
@@ -114,7 +115,7 @@ const Index = () => {
       </section>
 
       {/* About Section */}
-      <section id="about" className="min-h-screen flex items-center justify-center px-4 py-20">
+      <section id="about" className="min-h-screen flex items-center justify-center px-4 py-20 bg-gradient-to-br from-[#0f1829] via-[#1a2332] to-[#0B1120]">
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -144,7 +145,7 @@ const Index = () => {
       </section>
 
       {/* Events Section */}
-      <section id="events" className="min-h-screen px-4 py-20">
+      <section id="events" className="min-h-screen px-4 py-20 bg-gradient-to-br from-[#0B1120] via-[#0f1829] to-[#1a2332]">
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -191,7 +192,7 @@ const Index = () => {
       </section>
 
       {/* Horcrux Section */}
-      <section id="horcrux" className="min-h-screen flex items-center justify-center px-4 py-20">
+      <section id="horcrux" className="min-h-screen flex items-center justify-center px-4 py-20 bg-gradient-to-br from-[#1a2332] via-[#0f1829] to-[#0B1120]">
         <motion.div
           initial={{ opacity: 0, scale: 0.9 }}
           whileInView={{ opacity: 1, scale: 1 }}
