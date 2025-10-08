@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { Navigation } from "@/components/Navigation";
 import { VelocityScroll } from "@/components/VelocityScroll";
 import { EventCard } from "@/components/EventCard";
-import { Code2, Zap, Lightbulb, Calendar, Rocket, Trophy } from "lucide-react";
+import { Code2, Zap, Lightbulb, Calendar, Rocket } from "lucide-react";
 
 const Index = () => {
   const [activeSection, setActiveSection] = useState("home");
@@ -54,7 +54,7 @@ const Index = () => {
         transition={{ duration: 0.6 }}
         className="fixed top-8 left-8 z-40"
       >
-        <div className="w-20 h-20 relative">
+        <a href="/" className="block w-20 h-20 relative">
           <svg viewBox="0 0 100 100" className="w-full h-full">
             <circle
               cx="50"
@@ -80,7 +80,7 @@ const Index = () => {
               APPEX
             </text>
           </svg>
-        </div>
+        </a>
       </motion.div>
 
       {/* Hero Section */}
@@ -191,25 +191,6 @@ const Index = () => {
         </motion.div>
       </section>
 
-      {/* Horcrux Section */}
-      <section id="horcrux" className="min-h-screen flex items-center justify-center px-4 py-20 bg-gradient-to-br from-[#1a2332] via-[#0f1829] to-[#0B1120]">
-        <motion.div
-          initial={{ opacity: 0, scale: 0.9 }}
-          whileInView={{ opacity: 1, scale: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.8 }}
-          className="max-w-4xl mx-auto text-center"
-        >
-          <Trophy size={64} className="mx-auto mb-8 text-primary" />
-          <h2 className="text-5xl md:text-7xl font-bold mb-8">
-            <span className="text-primary">HORCRUX</span>
-          </h2>
-          <p className="text-xl md:text-2xl text-muted-foreground leading-relaxed">
-            The ultimate showcase of innovation and excellence. Where the best projects, 
-            ideas, and talents come together to define the future of app development at PES.
-          </p>
-        </motion.div>
-      </section>
 
       {/* Footer */}
       <footer className="border-t border-border py-12 px-4">
