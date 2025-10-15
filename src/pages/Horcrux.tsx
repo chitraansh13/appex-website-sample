@@ -5,6 +5,13 @@ import skyline1 from "@/assets/skyline-1.png";
 import skyline2 from "@/assets/skyline-2.png";
 import footsteps from "@/assets/footsteps.jpg";
 import horcruxItems from "@/assets/horcrux-items.png";
+import horcruxRing from "@/assets/horcrux-ring.jpg";
+import horcruxBook from "@/assets/horcrux-book.jpg";
+import horcruxLocket from "@/assets/horcrux-locket.jpg";
+import horcruxSnake from "@/assets/horcrux-snake.jpg";
+import horcruxCup from "@/assets/horcrux-cup.jpg";
+import horcruxDiadem from "@/assets/horcrux-diadem.jpg";
+import horcruxGlasses from "@/assets/horcrux-glasses.jpg";
 
 const Horcrux = () => {
   return (
@@ -49,26 +56,14 @@ const Horcrux = () => {
 
       {/* Hero Section */}
       <section 
-        className="relative min-h-screen flex items-center justify-center overflow-hidden"
+        className="relative min-h-screen overflow-hidden"
         style={{
           backgroundImage: `url(${horcruxHero})`,
           backgroundSize: 'cover',
           backgroundPosition: 'center'
         }}
-      >
-        <motion.div
-          initial={{ opacity: 0, scale: 0.9 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 1.2 }}
-          className="text-center z-10"
-        >
-          <h1 className="text-[12rem] md:text-[18rem] font-light tracking-wider text-white"
-            style={{ fontFamily: 'sans-serif', fontWeight: 300, letterSpacing: '0.05em' }}
-          >
-            HORCRUX 2.0
-          </h1>
-        </motion.div>
-      </section>
+      />
+
 
       {/* Why Join Section */}
       <section className="relative py-32 px-8 md:px-20">
@@ -145,37 +140,110 @@ const Horcrux = () => {
 
       {/* Individual Horcrux Details */}
       <section className="py-20 px-8 bg-gradient-to-b from-black to-gray-900">
-        <div className="max-w-6xl mx-auto space-y-32">
-          {[1, 2, 3].map((item, index) => (
-            <motion.div
-              key={item}
-              initial={{ opacity: 0, x: index % 2 === 0 ? -30 : 30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.8 }}
-              className="grid md:grid-cols-2 gap-12 items-center"
-            >
-              <div className="flex justify-center">
-                <div className="w-64 h-64 flex items-center justify-center">
-                  {/* Placeholder for individual horcrux images */}
-                  <div className="w-48 h-48 rounded-full border-4 flex items-center justify-center"
-                    style={{ borderColor: '#C5A572', background: 'rgba(197, 165, 114, 0.1)' }}
-                  >
-                    <span className="text-6xl" style={{ color: '#C5A572' }}>⚡</span>
-                  </div>
-                </div>
+        <div className="max-w-7xl mx-auto space-y-24">
+          {/* Snake */}
+          <motion.div
+            initial={{ opacity: 0, x: -30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
+            className="grid md:grid-cols-2 gap-16 items-center"
+          >
+            <div className="flex justify-center order-2 md:order-1">
+              <img 
+                src={horcruxSnake} 
+                alt="Snake Horcrux" 
+                className="w-80 h-80 object-contain"
+              />
+            </div>
+            <div className="order-1 md:order-2">
+              <div className="relative p-8 rounded-3xl border-2 border-white"
+                style={{ background: 'linear-gradient(135deg, #8B7355 0%, #6B5644 100%)' }}
+              >
+                <p className="text-white leading-relaxed">
+                  Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum.
+                </p>
               </div>
-              <div>
-                <div className="relative p-8 rounded-3xl border-2 border-white"
-                  style={{ background: 'linear-gradient(135deg, #8B7355 0%, #6B5644 100%)' }}
-                >
-                  <p className="text-white leading-relaxed">
-                    Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum.
-                  </p>
-                </div>
+            </div>
+          </motion.div>
+
+          {/* Cup */}
+          <motion.div
+            initial={{ opacity: 0, x: 30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
+            className="grid md:grid-cols-2 gap-16 items-center"
+          >
+            <div className="order-1">
+              <div className="relative p-8 rounded-3xl border-2 border-white"
+                style={{ background: 'linear-gradient(135deg, #8B7355 0%, #6B5644 100%)' }}
+              >
+                <p className="text-white leading-relaxed">
+                  Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum.
+                </p>
               </div>
-            </motion.div>
-          ))}
+            </div>
+            <div className="flex justify-center order-2">
+              <img 
+                src={horcruxCup} 
+                alt="Cup Horcrux" 
+                className="w-80 h-80 object-contain"
+              />
+            </div>
+          </motion.div>
+
+          {/* Book */}
+          <motion.div
+            initial={{ opacity: 0, x: -30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
+            className="grid md:grid-cols-2 gap-16 items-center"
+          >
+            <div className="flex justify-center order-2 md:order-1">
+              <img 
+                src={horcruxBook} 
+                alt="Book Horcrux" 
+                className="w-80 h-80 object-contain"
+              />
+            </div>
+            <div className="order-1 md:order-2">
+              <div className="relative p-8 rounded-3xl border-2 border-white"
+                style={{ background: 'linear-gradient(135deg, #8B7355 0%, #6B5644 100%)' }}
+              >
+                <p className="text-white leading-relaxed">
+                  Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum.
+                </p>
+              </div>
+            </div>
+          </motion.div>
+
+          {/* Glasses */}
+          <motion.div
+            initial={{ opacity: 0, x: 30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
+            className="grid md:grid-cols-2 gap-16 items-center"
+          >
+            <div className="order-1">
+              <div className="relative p-8 rounded-3xl border-2 border-white"
+                style={{ background: 'linear-gradient(135deg, #8B7355 0%, #6B5644 100%)' }}
+              >
+                <p className="text-white leading-relaxed">
+                  Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum.
+                </p>
+              </div>
+            </div>
+            <div className="flex justify-center order-2">
+              <img 
+                src={horcruxGlasses} 
+                alt="Glasses Horcrux" 
+                className="w-80 h-80 object-contain"
+              />
+            </div>
+          </motion.div>
         </div>
       </section>
 
@@ -293,37 +361,50 @@ const Horcrux = () => {
       </section>
 
       {/* Q&A Section */}
-      <section className="relative py-32 px-8 bg-gradient-to-b from-gray-900 to-black">
-        <div className="max-w-4xl mx-auto">
-          <motion.h2
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="text-5xl font-bold text-center mb-16"
+      <section className="relative py-32 px-8 md:px-20 bg-gradient-to-b from-gray-900 to-black">
+        <div className="max-w-6xl mx-auto">
+          <div className="relative border-2 rounded-3xl p-16 md:p-20"
+            style={{ 
+              borderColor: '#C5A572',
+              background: 'rgba(0,0,0,0.6)'
+            }}
           >
-            <span className="text-white">Q</span>
-            <span style={{ color: '#C5A572' }}>&amp;</span>
-            <span className="text-white">A</span>
-          </motion.h2>
+            {/* Corner ornaments */}
+            <div className="absolute top-0 left-0 w-16 h-16 border-l-2 border-t-2 rounded-tl-3xl" style={{ borderColor: '#C5A572' }} />
+            <div className="absolute top-0 right-0 w-16 h-16 border-r-2 border-t-2 rounded-tr-3xl" style={{ borderColor: '#C5A572' }} />
+            <div className="absolute bottom-0 left-0 w-16 h-16 border-l-2 border-b-2 rounded-bl-3xl" style={{ borderColor: '#C5A572' }} />
+            <div className="absolute bottom-0 right-0 w-16 h-16 border-r-2 border-b-2 rounded-br-3xl" style={{ borderColor: '#C5A572' }} />
+            
+            <motion.h2
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6 }}
+              className="text-5xl font-bold text-center mb-12"
+            >
+              <span className="text-white">Q</span>
+              <span style={{ color: '#C5A572' }}>&amp;</span>
+              <span className="text-white">A</span>
+            </motion.h2>
 
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-            className="space-y-6 text-lg leading-relaxed text-white"
-          >
-            <p>
-              Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum zzril delenit augue duis dolore te feugait nulla facilisi.
-            </p>
-            <p>
-              Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.
-            </p>
-            <p>
-              Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum zzril delenit augue duis dolore te feugait.
-            </p>
-          </motion.div>
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6, delay: 0.2 }}
+              className="space-y-6 text-lg leading-relaxed text-white"
+            >
+              <p>
+                Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum zzril delenit augue duis dolore te feugait nulla facilisi.
+              </p>
+              <p>
+                Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.
+              </p>
+              <p>
+                Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum zzril delenit augue duis dolore te feugait.
+              </p>
+            </motion.div>
+          </div>
         </div>
       </section>
 
