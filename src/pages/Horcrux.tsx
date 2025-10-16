@@ -290,7 +290,7 @@ const Horcrux = () => {
             {/* Vertical timeline line */}
             <div className="absolute left-1/2 top-0 bottom-0 w-0.5" style={{ background: '#C5A572', transform: 'translateX(-50%)' }} />
             
-            <div className="space-y-20">
+            <div className="space-y-24">
               {[
                 { date: 'OCT 21', event: 'Registration Opens' },
                 { date: 'NOV 15', event: 'Hackathon Begins' },
@@ -303,24 +303,41 @@ const Horcrux = () => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.6, delay: index * 0.2 }}
-                  className="relative flex items-center justify-center"
+                  className="relative"
                 >
                   {/* Timeline dot */}
-                  <div className="absolute left-1/2 w-8 h-8 rounded-full"
-                    style={{ background: '#C5A572', transform: 'translateX(-50%)' }}
+                  <div className="absolute left-1/2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full z-10"
+                    style={{ background: '#C5A572', transform: 'translate(-50%, -50%)' }}
                   />
                   
-                  <div className="grid grid-cols-2 gap-8 w-full">
-                    <div className={`text-right ${index % 2 === 0 ? 'col-start-1' : 'col-start-2'}`}>
-                      <span className="text-4xl font-bold" style={{ color: '#C5A572' }}>
-                        {item.date}
-                      </span>
-                    </div>
-                    <div className={index % 2 === 0 ? 'col-start-2' : 'col-start-1 text-right'}>
-                      <span className="text-2xl text-white">
-                        {item.event}
-                      </span>
-                    </div>
+                  <div className="grid grid-cols-2 gap-16 items-center">
+                    {index % 2 === 0 ? (
+                      <>
+                        <div className="text-right pr-12">
+                          <span className="text-4xl font-bold" style={{ color: '#C5A572' }}>
+                            {item.date}
+                          </span>
+                        </div>
+                        <div className="pl-12">
+                          <span className="text-2xl text-white">
+                            {item.event}
+                          </span>
+                        </div>
+                      </>
+                    ) : (
+                      <>
+                        <div className="text-right pr-12">
+                          <span className="text-2xl text-white">
+                            {item.event}
+                          </span>
+                        </div>
+                        <div className="pl-12">
+                          <span className="text-4xl font-bold" style={{ color: '#C5A572' }}>
+                            {item.date}
+                          </span>
+                        </div>
+                      </>
+                    )}
                   </div>
                 </motion.div>
               ))}

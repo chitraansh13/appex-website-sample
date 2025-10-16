@@ -145,18 +145,35 @@ const Index = () => {
       </section>
 
       {/* Events Section */}
-      <section id="events" className="min-h-screen px-4 py-20 bg-gradient-to-br from-[#0B1120] via-[#0f1829] to-[#1a2332]">
+      <section id="events" className="min-h-screen px-4 py-32 bg-gradient-to-br from-[#0B1120] via-[#0f1829] to-[#1a2332] relative overflow-hidden">
+        {/* Decorative background elements */}
+        <div className="absolute inset-0 opacity-10">
+          <div className="absolute top-20 left-10 w-72 h-72 bg-primary rounded-full blur-[120px]" />
+          <div className="absolute bottom-20 right-10 w-96 h-96 bg-primary rounded-full blur-[140px]" />
+        </div>
+
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
-          className="max-w-7xl mx-auto"
+          className="max-w-7xl mx-auto relative z-10"
         >
-          <h2 className="text-5xl md:text-6xl font-bold mb-16 text-center">
-            Previous <span className="text-primary">Events</span>
-          </h2>
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="text-center mb-20">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6 }}
+            >
+              <h2 className="text-6xl md:text-7xl font-black mb-4 bg-gradient-to-r from-primary via-primary/80 to-primary bg-clip-text text-transparent">
+                Previous Events
+              </h2>
+              <div className="w-32 h-1 bg-primary mx-auto rounded-full" />
+            </motion.div>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <EventCard
               title="Cloner's Quarter"
               description="A twisty challenge where participants clone an existing app in both design and functionality. Teams duplicate an existing app, showing off their technical accuracy, creativity, and ability to reimagine existing platforms with precision and strong coding skills."
