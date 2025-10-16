@@ -44,7 +44,7 @@ const Index = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-[#0B1120] via-[#0f1829] to-[#1a2332]">
+    <div className="min-h-screen bg-gradient-to-br from-[#0B1120] via-[#0f1829] to-[#1a2332] transition-all duration-700">
       <Navigation activeSection={activeSection} onNavigate={scrollToSection} />
 
       {/* Logo - Fixed Top Left */}
@@ -85,16 +85,22 @@ const Index = () => {
 
       {/* Hero Section */}
       <section id="home" className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden">
+        {/* Glassy background orbs */}
+        <div className="absolute inset-0 overflow-hidden">
+          <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/20 rounded-full blur-[100px] animate-pulse" />
+          <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-accent/20 rounded-full blur-[100px] animate-pulse delay-1000" />
+        </div>
+
         <motion.div
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8 }}
           className="text-center z-10 px-4"
         >
-          <h1 className="text-[12rem] md:text-[18rem] lg:text-[22rem] font-black text-foreground mb-4 tracking-tighter leading-none">
+          <h1 className="text-[12rem] md:text-[18rem] lg:text-[22rem] font-black text-foreground mb-4 tracking-tighter leading-none drop-shadow-2xl">
             APPEX
           </h1>
-          <p className="text-2xl md:text-3xl text-muted-foreground font-light tracking-wide">
+          <p className="text-2xl md:text-3xl text-muted-foreground font-light tracking-wide transition-all duration-500">
             Lorem ipsum
           </p>
         </motion.div>
@@ -104,39 +110,44 @@ const Index = () => {
           <VelocityScroll
             text="APPEX"
             direction="left"
-            className="text-6xl font-black text-primary rotate-[-2deg] py-4 bg-primary/10"
+            className="text-6xl font-black text-primary rotate-[-2deg] py-4 bg-primary/10 backdrop-blur-sm transition-all duration-500"
           />
           <VelocityScroll
             text="APPEX"
             direction="right"
-            className="text-6xl font-black text-primary rotate-[2deg] py-4 bg-primary/10"
+            className="text-6xl font-black text-primary rotate-[2deg] py-4 bg-primary/10 backdrop-blur-sm transition-all duration-500"
           />
         </div>
       </section>
 
       {/* About Section */}
-      <section id="about" className="min-h-screen flex items-center justify-center px-4 py-20 bg-gradient-to-br from-[#0f1829] via-[#1a2332] to-[#0B1120]">
+      <section id="about" className="min-h-screen flex items-center justify-center px-4 py-20 bg-gradient-to-br from-[#0f1829] via-[#1a2332] to-[#0B1120] transition-all duration-700 relative overflow-hidden">
+        {/* Glassy floating card effect */}
+        <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+          <div className="w-[800px] h-[600px] bg-primary/5 rounded-[3rem] blur-3xl" />
+        </div>
+
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
-          className="max-w-5xl mx-auto"
+          className="max-w-5xl mx-auto relative backdrop-blur-sm bg-card/30 border border-border/50 rounded-3xl p-12 shadow-2xl"
         >
-          <h2 className="text-5xl md:text-6xl font-bold mb-12 text-center">
+          <h2 className="text-5xl md:text-6xl font-bold mb-12 text-center transition-all duration-500">
             About <span className="text-primary">The Club</span>
           </h2>
           <div className="space-y-6 text-lg md:text-xl leading-relaxed text-muted-foreground">
-            <p>
+            <p className="transition-all duration-500 hover:text-foreground">
               It's the official app-development club of PES, run by a bunch of innovators who love 
               turning ideas into real, functional apps. From brainstorming wild concepts to polishing 
               sleek interfaces, Appex is all about experimenting, collaborating, and pushing the limits 
               of what tech can do.
             </p>
-            <p>
+            <p className="transition-all duration-500 hover:text-foreground">
               Think of it as a playground for developers who want to build, break, and reimagine apps — together.
             </p>
-            <p className="text-foreground font-medium">
+            <p className="text-foreground font-medium transition-all duration-500">
               It's a space where students turn ideas into impactful apps, experiment with new tech, 
               and grow as developers while working together in a creative, hands-on environment.
             </p>
@@ -145,11 +156,11 @@ const Index = () => {
       </section>
 
       {/* Events Section */}
-      <section id="events" className="min-h-screen px-4 py-32 bg-gradient-to-br from-[#0B1120] via-[#0f1829] to-[#1a2332] relative overflow-hidden">
-        {/* Decorative background elements */}
+      <section id="events" className="min-h-screen px-4 py-32 bg-gradient-to-br from-[#0B1120] via-[#0f1829] to-[#1a2332] relative overflow-hidden transition-all duration-700">
+        {/* Glassy decorative background elements */}
         <div className="absolute inset-0 opacity-10">
-          <div className="absolute top-20 left-10 w-72 h-72 bg-primary rounded-full blur-[120px]" />
-          <div className="absolute bottom-20 right-10 w-96 h-96 bg-primary rounded-full blur-[140px]" />
+          <div className="absolute top-20 left-10 w-72 h-72 bg-primary rounded-full blur-[120px] animate-pulse" />
+          <div className="absolute bottom-20 right-10 w-96 h-96 bg-primary rounded-full blur-[140px] animate-pulse delay-700" />
         </div>
 
         <motion.div
@@ -165,11 +176,14 @@ const Index = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
+              className="relative inline-block"
             >
-              <h2 className="text-6xl md:text-7xl font-black mb-4 bg-gradient-to-r from-primary via-primary/80 to-primary bg-clip-text text-transparent">
+              {/* Glassy background for heading */}
+              <div className="absolute inset-0 bg-primary/10 blur-3xl rounded-full" />
+              <h2 className="text-6xl md:text-7xl font-black mb-4 bg-gradient-to-r from-primary via-primary/80 to-primary bg-clip-text text-transparent relative z-10 transition-all duration-500">
                 Previous Events
               </h2>
-              <div className="w-32 h-1 bg-primary mx-auto rounded-full" />
+              <div className="w-32 h-1 bg-gradient-to-r from-transparent via-primary to-transparent mx-auto rounded-full relative z-10 transition-all duration-500" />
             </motion.div>
           </div>
 

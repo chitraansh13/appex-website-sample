@@ -155,100 +155,142 @@ const Horcrux = () => {
                 className="w-full max-w-4xl mx-auto"
               />
               
-              {/* Hover areas for each horcrux */}
+              {/* Hover areas for each horcrux with book-opening effect */}
               {/* Ring - Top Left */}
-              <div className="absolute top-[5%] left-[8%] w-[20%] h-[35%] cursor-pointer group/ring">
-                <div className="absolute inset-0 hover:bg-white/10 transition-colors rounded-full" />
-                <div className="absolute top-full left-1/2 -translate-x-1/2 mt-4 opacity-0 group-hover/ring:opacity-100 transition-opacity pointer-events-none z-10">
-                  <div className="relative p-6 rounded-3xl border-2 border-white w-80"
-                    style={{ background: 'linear-gradient(135deg, #8B7355 0%, #6B5644 100%)' }}
+              <div className="absolute top-[2%] left-[5%] w-[20%] h-[35%] cursor-pointer group/ring">
+                <div className="absolute inset-0 hover:bg-white/10 transition-all duration-500 rounded-full" />
+                <div className="absolute top-full left-1/2 -translate-x-1/2 mt-6 opacity-0 scale-50 group-hover/ring:opacity-100 group-hover/ring:scale-100 transition-all duration-500 ease-out pointer-events-none z-10 perspective-1000">
+                  <div className="relative p-8 rounded-3xl border-2 border-[#C5A572] w-96 shadow-2xl backdrop-blur-sm"
+                    style={{ 
+                      background: 'linear-gradient(135deg, rgba(139, 115, 85, 0.95) 0%, rgba(107, 86, 68, 0.95) 100%)',
+                      transformStyle: 'preserve-3d',
+                      animation: 'bookOpen 0.5s ease-out'
+                    }}
                   >
-                    <p className="text-white leading-relaxed text-sm">
-                      Track 1: Innovation & Technology - Build cutting-edge solutions using emerging technologies to solve real-world problems.
+                    <div className="absolute -top-1 left-1/2 -translate-x-1/2 w-3 h-3 rotate-45 border-l-2 border-t-2 border-[#C5A572]" style={{ background: 'linear-gradient(135deg, rgba(139, 115, 85, 0.95) 0%, rgba(107, 86, 68, 0.95) 100%)' }} />
+                    <p className="text-white leading-relaxed text-base font-light">
+                      <span className="font-bold text-[#C5A572] block mb-2">Track 1: Innovation & Technology</span>
+                      Build cutting-edge solutions using emerging technologies to solve real-world problems.
                     </p>
                   </div>
                 </div>
               </div>
 
               {/* Book - Top Center */}
-              <div className="absolute top-[5%] left-[38%] w-[24%] h-[35%] cursor-pointer group/book">
-                <div className="absolute inset-0 hover:bg-white/10 transition-colors rounded-lg" />
-                <div className="absolute top-full left-1/2 -translate-x-1/2 mt-4 opacity-0 group-hover/book:opacity-100 transition-opacity pointer-events-none z-10">
-                  <div className="relative p-6 rounded-3xl border-2 border-white w-80"
-                    style={{ background: 'linear-gradient(135deg, #8B7355 0%, #6B5644 100%)' }}
+              <div className="absolute top-[2%] left-[40%] w-[20%] h-[35%] cursor-pointer group/book">
+                <div className="absolute inset-0 hover:bg-white/10 transition-all duration-500 rounded-lg" />
+                <div className="absolute top-full left-1/2 -translate-x-1/2 mt-6 opacity-0 scale-50 group-hover/book:opacity-100 group-hover/book:scale-100 transition-all duration-500 ease-out pointer-events-none z-10">
+                  <div className="relative p-8 rounded-3xl border-2 border-[#C5A572] w-96 shadow-2xl backdrop-blur-sm"
+                    style={{ 
+                      background: 'linear-gradient(135deg, rgba(139, 115, 85, 0.95) 0%, rgba(107, 86, 68, 0.95) 100%)',
+                      transformStyle: 'preserve-3d',
+                      animation: 'bookOpen 0.5s ease-out'
+                    }}
                   >
-                    <p className="text-white leading-relaxed text-sm">
-                      Track 2: Education & Learning - Create platforms and tools that make education accessible and engaging for everyone.
+                    <div className="absolute -top-1 left-1/2 -translate-x-1/2 w-3 h-3 rotate-45 border-l-2 border-t-2 border-[#C5A572]" style={{ background: 'linear-gradient(135deg, rgba(139, 115, 85, 0.95) 0%, rgba(107, 86, 68, 0.95) 100%)' }} />
+                    <p className="text-white leading-relaxed text-base font-light">
+                      <span className="font-bold text-[#C5A572] block mb-2">Track 2: Education & Learning</span>
+                      Create platforms and tools that make education accessible and engaging for everyone.
                     </p>
                   </div>
                 </div>
               </div>
 
               {/* Locket - Top Right */}
-              <div className="absolute top-[5%] right-[8%] w-[20%] h-[35%] cursor-pointer group/locket">
-                <div className="absolute inset-0 hover:bg-white/10 transition-colors rounded-full" />
-                <div className="absolute top-full left-1/2 -translate-x-1/2 mt-4 opacity-0 group-hover/locket:opacity-100 transition-opacity pointer-events-none z-10">
-                  <div className="relative p-6 rounded-3xl border-2 border-white w-80"
-                    style={{ background: 'linear-gradient(135deg, #8B7355 0%, #6B5644 100%)' }}
+              <div className="absolute top-[2%] right-[5%] w-[20%] h-[35%] cursor-pointer group/locket">
+                <div className="absolute inset-0 hover:bg-white/10 transition-all duration-500 rounded-full" />
+                <div className="absolute top-full left-1/2 -translate-x-1/2 mt-6 opacity-0 scale-50 group-hover/locket:opacity-100 group-hover/locket:scale-100 transition-all duration-500 ease-out pointer-events-none z-10">
+                  <div className="relative p-8 rounded-3xl border-2 border-[#C5A572] w-96 shadow-2xl backdrop-blur-sm"
+                    style={{ 
+                      background: 'linear-gradient(135deg, rgba(139, 115, 85, 0.95) 0%, rgba(107, 86, 68, 0.95) 100%)',
+                      transformStyle: 'preserve-3d',
+                      animation: 'bookOpen 0.5s ease-out'
+                    }}
                   >
-                    <p className="text-white leading-relaxed text-sm">
-                      Track 3: Health & Wellness - Develop solutions for mental health, accessibility, and healthcare delivery.
+                    <div className="absolute -top-1 left-1/2 -translate-x-1/2 w-3 h-3 rotate-45 border-l-2 border-t-2 border-[#C5A572]" style={{ background: 'linear-gradient(135deg, rgba(139, 115, 85, 0.95) 0%, rgba(107, 86, 68, 0.95) 100%)' }} />
+                    <p className="text-white leading-relaxed text-base font-light">
+                      <span className="font-bold text-[#C5A572] block mb-2">Track 3: Health & Wellness</span>
+                      Develop solutions for mental health, accessibility, and healthcare delivery.
                     </p>
                   </div>
                 </div>
               </div>
 
               {/* Snake - Bottom Left */}
-              <div className="absolute bottom-[8%] left-[5%] w-[22%] h-[40%] cursor-pointer group/snake">
-                <div className="absolute inset-0 hover:bg-white/10 transition-colors rounded-full" />
-                <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-4 opacity-0 group-hover/snake:opacity-100 transition-opacity pointer-events-none z-10">
-                  <div className="relative p-6 rounded-3xl border-2 border-white w-80"
-                    style={{ background: 'linear-gradient(135deg, #8B7355 0%, #6B5644 100%)' }}
+              <div className="absolute bottom-[10%] left-[2%] w-[20%] h-[38%] cursor-pointer group/snake">
+                <div className="absolute inset-0 hover:bg-white/10 transition-all duration-500 rounded-full" />
+                <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-6 opacity-0 scale-50 group-hover/snake:opacity-100 group-hover/snake:scale-100 transition-all duration-500 ease-out pointer-events-none z-10">
+                  <div className="relative p-8 rounded-3xl border-2 border-[#C5A572] w-96 shadow-2xl backdrop-blur-sm"
+                    style={{ 
+                      background: 'linear-gradient(135deg, rgba(139, 115, 85, 0.95) 0%, rgba(107, 86, 68, 0.95) 100%)',
+                      transformStyle: 'preserve-3d',
+                      animation: 'bookOpen 0.5s ease-out'
+                    }}
                   >
-                    <p className="text-white leading-relaxed text-sm">
-                      Track 4: Sustainability - Build eco-friendly solutions addressing climate change and environmental conservation.
+                    <div className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-3 h-3 rotate-45 border-r-2 border-b-2 border-[#C5A572]" style={{ background: 'linear-gradient(135deg, rgba(139, 115, 85, 0.95) 0%, rgba(107, 86, 68, 0.95) 100%)' }} />
+                    <p className="text-white leading-relaxed text-base font-light">
+                      <span className="font-bold text-[#C5A572] block mb-2">Track 4: Sustainability</span>
+                      Build eco-friendly solutions addressing climate change and environmental conservation.
                     </p>
                   </div>
                 </div>
               </div>
 
               {/* Diadem - Bottom Center */}
-              <div className="absolute bottom-[15%] left-[35%] w-[30%] h-[35%] cursor-pointer group/diadem">
-                <div className="absolute inset-0 hover:bg-white/10 transition-colors" />
-                <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-4 opacity-0 group-hover/diadem:opacity-100 transition-opacity pointer-events-none z-10">
-                  <div className="relative p-6 rounded-3xl border-2 border-white w-80"
-                    style={{ background: 'linear-gradient(135deg, #8B7355 0%, #6B5644 100%)' }}
+              <div className="absolute bottom-[18%] left-[40%] w-[20%] h-[30%] cursor-pointer group/diadem">
+                <div className="absolute inset-0 hover:bg-white/10 transition-all duration-500" />
+                <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-6 opacity-0 scale-50 group-hover/diadem:opacity-100 group-hover/diadem:scale-100 transition-all duration-500 ease-out pointer-events-none z-10">
+                  <div className="relative p-8 rounded-3xl border-2 border-[#C5A572] w-96 shadow-2xl backdrop-blur-sm"
+                    style={{ 
+                      background: 'linear-gradient(135deg, rgba(139, 115, 85, 0.95) 0%, rgba(107, 86, 68, 0.95) 100%)',
+                      transformStyle: 'preserve-3d',
+                      animation: 'bookOpen 0.5s ease-out'
+                    }}
                   >
-                    <p className="text-white leading-relaxed text-sm">
-                      Track 5: Social Impact - Create solutions for women's safety, community development, and social equality.
+                    <div className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-3 h-3 rotate-45 border-r-2 border-b-2 border-[#C5A572]" style={{ background: 'linear-gradient(135deg, rgba(139, 115, 85, 0.95) 0%, rgba(107, 86, 68, 0.95) 100%)' }} />
+                    <p className="text-white leading-relaxed text-base font-light">
+                      <span className="font-bold text-[#C5A572] block mb-2">Track 5: Social Impact</span>
+                      Create solutions for women's safety, community development, and social equality.
                     </p>
                   </div>
                 </div>
               </div>
 
               {/* Cup - Bottom Right */}
-              <div className="absolute bottom-[8%] right-[8%] w-[22%] h-[40%] cursor-pointer group/cup">
-                <div className="absolute inset-0 hover:bg-white/10 transition-colors rounded-lg" />
-                <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-4 opacity-0 group-hover/cup:opacity-100 transition-opacity pointer-events-none z-10">
-                  <div className="relative p-6 rounded-3xl border-2 border-white w-80"
-                    style={{ background: 'linear-gradient(135deg, #8B7355 0%, #6B5644 100%)' }}
+              <div className="absolute bottom-[10%] right-[2%] w-[20%] h-[38%] cursor-pointer group/cup">
+                <div className="absolute inset-0 hover:bg-white/10 transition-all duration-500 rounded-lg" />
+                <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-6 opacity-0 scale-50 group-hover/cup:opacity-100 group-hover/cup:scale-100 transition-all duration-500 ease-out pointer-events-none z-10">
+                  <div className="relative p-8 rounded-3xl border-2 border-[#C5A572] w-96 shadow-2xl backdrop-blur-sm"
+                    style={{ 
+                      background: 'linear-gradient(135deg, rgba(139, 115, 85, 0.95) 0%, rgba(107, 86, 68, 0.95) 100%)',
+                      transformStyle: 'preserve-3d',
+                      animation: 'bookOpen 0.5s ease-out'
+                    }}
                   >
-                    <p className="text-white leading-relaxed text-sm">
-                      Track 6: Open Innovation - Surprise us with your creativity! Build anything that makes a positive societal impact.
+                    <div className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-3 h-3 rotate-45 border-r-2 border-b-2 border-[#C5A572]" style={{ background: 'linear-gradient(135deg, rgba(139, 115, 85, 0.95) 0%, rgba(107, 86, 68, 0.95) 100%)' }} />
+                    <p className="text-white leading-relaxed text-base font-light">
+                      <span className="font-bold text-[#C5A572] block mb-2">Track 6: Open Innovation</span>
+                      Surprise us with your creativity! Build anything that makes a positive societal impact.
                     </p>
                   </div>
                 </div>
               </div>
 
               {/* Glasses - Center Bottom */}
-              <div className="absolute bottom-[0%] left-[40%] w-[20%] h-[25%] cursor-pointer group/glasses">
-                <div className="absolute inset-0 hover:bg-white/10 transition-colors rounded-full" />
-                <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-4 opacity-0 group-hover/glasses:opacity-100 transition-opacity pointer-events-none z-10">
-                  <div className="relative p-6 rounded-3xl border-2 border-white w-80"
-                    style={{ background: 'linear-gradient(135deg, #8B7355 0%, #6B5644 100%)' }}
+              <div className="absolute bottom-[2%] left-[42%] w-[16%] h-[20%] cursor-pointer group/glasses">
+                <div className="absolute inset-0 hover:bg-white/10 transition-all duration-500 rounded-full" />
+                <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-6 opacity-0 scale-50 group-hover/glasses:opacity-100 group-hover/glasses:scale-100 transition-all duration-500 ease-out pointer-events-none z-10">
+                  <div className="relative p-8 rounded-3xl border-2 border-[#C5A572] w-96 shadow-2xl backdrop-blur-sm"
+                    style={{ 
+                      background: 'linear-gradient(135deg, rgba(139, 115, 85, 0.95) 0%, rgba(107, 86, 68, 0.95) 100%)',
+                      transformStyle: 'preserve-3d',
+                      animation: 'bookOpen 0.5s ease-out'
+                    }}
                   >
-                    <p className="text-white leading-relaxed text-sm">
-                      Track 7: Accessibility - Design inclusive solutions that make technology accessible to people with disabilities.
+                    <div className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-3 h-3 rotate-45 border-r-2 border-b-2 border-[#C5A572]" style={{ background: 'linear-gradient(135deg, rgba(139, 115, 85, 0.95) 0%, rgba(107, 86, 68, 0.95) 100%)' }} />
+                    <p className="text-white leading-relaxed text-base font-light">
+                      <span className="font-bold text-[#C5A572] block mb-2">Track 7: Accessibility</span>
+                      Design inclusive solutions that make technology accessible to people with disabilities.
                     </p>
                   </div>
                 </div>
