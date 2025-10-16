@@ -65,6 +65,30 @@ const Horcrux = () => {
       />
 
 
+      {/* Hero Text Section */}
+      <section className="relative py-32 px-8 md:px-20 bg-black">
+        <div className="max-w-4xl mx-auto text-center">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
+          >
+            <h2 className="text-5xl md:text-6xl font-bold mb-8" style={{ color: '#C5A572' }}>
+              Horcrux 2.0
+            </h2>
+            <div className="space-y-6 text-lg leading-relaxed text-white">
+              <p>
+                Horcrux 2.0 is a state-level offline hackathon hosted at PES University, RR Campus, a 24-hour chaos-filled creativity fest where developers, designers, and innovators come together to build real solutions that matter. It's all about coding, designing, brainstorming, breaking things, fixing them, and turning wild ideas into reality.
+              </p>
+              <p>
+                This year's theme, <span style={{ color: '#C5A572' }}>Societal Impact</span>, challenges you to use tech for good; tackling issues like sustainability, education, mental health, accessibility, and women's safety. Whether you're here to learn, experiment, or just vibe with brilliant minds, Horcrux is where you grow, create, and maybe even win big prize pool. So grab your team, bring your caffeine, and let the magic begin! 🪄
+              </p>
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
       {/* Why Join Section */}
       <section className="relative py-32 px-8 md:px-20">
         <div className="absolute inset-0 opacity-20">
@@ -95,27 +119,22 @@ const Horcrux = () => {
                 style={{ color: '#C5A572' }}
               >
                 <span className="text-2xl">◇ ✦</span>
-                <span>WHY YOU SHOULD JOIN?</span>
+                <span>WHY JOIN?</span>
                 <span className="text-2xl">✦ ◇</span>
               </h2>
 
-              <div className="space-y-6 text-lg leading-relaxed text-white">
-                <p>
-                  Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum zzril delenit augue duis dolore te feugait nulla facilisi.
-                </p>
-                <p>
-                  Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.
-                </p>
-                <p>
-                  Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum zzril delenit augue duis dolore te feugait nulla.
-                </p>
+              <div className="space-y-4 text-xl leading-relaxed text-white text-center">
+                <p>✨ Meet brilliant coders & creators</p>
+                <p>📚 Learn, experiment, and grow</p>
+                <p>🏆 Win from a prize pool</p>
+                <p>💡 Build something that actually helps people</p>
               </div>
             </motion.div>
           </div>
         </div>
       </section>
 
-      {/* Tom Marvolo Riddle Section */}
+      {/* Tom Marvolo Riddle Section with Hover */}
       <section className="relative py-32 px-8">
         <div className="absolute inset-0 opacity-10">
           <img src={skyline1} alt="" className="absolute top-0 w-full h-64 object-cover" />
@@ -127,121 +146,113 @@ const Horcrux = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
-            className="text-center mb-20"
+            className="text-center"
           >
-            <img 
-              src={horcruxItems} 
-              alt="Tom Marvolo Riddle Horcruxes" 
-              className="w-full max-w-4xl mx-auto"
-            />
-          </motion.div>
-        </div>
-      </section>
-
-      {/* Individual Horcrux Details */}
-      <section className="py-20 px-8 bg-gradient-to-b from-black to-gray-900">
-        <div className="max-w-7xl mx-auto space-y-24">
-          {/* Snake */}
-          <motion.div
-            initial={{ opacity: 0, x: -30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
-            className="grid md:grid-cols-2 gap-16 items-center"
-          >
-            <div className="flex justify-center order-2 md:order-1">
+            <div className="relative inline-block group">
               <img 
-                src={horcruxSnake} 
-                alt="Snake Horcrux" 
-                className="w-80 h-80 object-contain"
+                src={horcruxItems} 
+                alt="Tom Marvolo Riddle Horcruxes" 
+                className="w-full max-w-4xl mx-auto"
               />
-            </div>
-            <div className="order-1 md:order-2">
-              <div className="relative p-8 rounded-3xl border-2 border-white"
-                style={{ background: 'linear-gradient(135deg, #8B7355 0%, #6B5644 100%)' }}
-              >
-                <p className="text-white leading-relaxed">
-                  Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum.
-                </p>
+              
+              {/* Hover areas for each horcrux */}
+              {/* Ring - Top Left */}
+              <div className="absolute top-[5%] left-[8%] w-[20%] h-[35%] cursor-pointer group/ring">
+                <div className="absolute inset-0 hover:bg-white/10 transition-colors rounded-full" />
+                <div className="absolute top-full left-1/2 -translate-x-1/2 mt-4 opacity-0 group-hover/ring:opacity-100 transition-opacity pointer-events-none z-10">
+                  <div className="relative p-6 rounded-3xl border-2 border-white w-80"
+                    style={{ background: 'linear-gradient(135deg, #8B7355 0%, #6B5644 100%)' }}
+                  >
+                    <p className="text-white leading-relaxed text-sm">
+                      Track 1: Innovation & Technology - Build cutting-edge solutions using emerging technologies to solve real-world problems.
+                    </p>
+                  </div>
+                </div>
               </div>
-            </div>
-          </motion.div>
 
-          {/* Cup */}
-          <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
-            className="grid md:grid-cols-2 gap-16 items-center"
-          >
-            <div className="order-1">
-              <div className="relative p-8 rounded-3xl border-2 border-white"
-                style={{ background: 'linear-gradient(135deg, #8B7355 0%, #6B5644 100%)' }}
-              >
-                <p className="text-white leading-relaxed">
-                  Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum.
-                </p>
+              {/* Book - Top Center */}
+              <div className="absolute top-[5%] left-[38%] w-[24%] h-[35%] cursor-pointer group/book">
+                <div className="absolute inset-0 hover:bg-white/10 transition-colors rounded-lg" />
+                <div className="absolute top-full left-1/2 -translate-x-1/2 mt-4 opacity-0 group-hover/book:opacity-100 transition-opacity pointer-events-none z-10">
+                  <div className="relative p-6 rounded-3xl border-2 border-white w-80"
+                    style={{ background: 'linear-gradient(135deg, #8B7355 0%, #6B5644 100%)' }}
+                  >
+                    <p className="text-white leading-relaxed text-sm">
+                      Track 2: Education & Learning - Create platforms and tools that make education accessible and engaging for everyone.
+                    </p>
+                  </div>
+                </div>
               </div>
-            </div>
-            <div className="flex justify-center order-2">
-              <img 
-                src={horcruxCup} 
-                alt="Cup Horcrux" 
-                className="w-80 h-80 object-contain"
-              />
-            </div>
-          </motion.div>
 
-          {/* Book */}
-          <motion.div
-            initial={{ opacity: 0, x: -30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
-            className="grid md:grid-cols-2 gap-16 items-center"
-          >
-            <div className="flex justify-center order-2 md:order-1">
-              <img 
-                src={horcruxBook} 
-                alt="Book Horcrux" 
-                className="w-80 h-80 object-contain"
-              />
-            </div>
-            <div className="order-1 md:order-2">
-              <div className="relative p-8 rounded-3xl border-2 border-white"
-                style={{ background: 'linear-gradient(135deg, #8B7355 0%, #6B5644 100%)' }}
-              >
-                <p className="text-white leading-relaxed">
-                  Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum.
-                </p>
+              {/* Locket - Top Right */}
+              <div className="absolute top-[5%] right-[8%] w-[20%] h-[35%] cursor-pointer group/locket">
+                <div className="absolute inset-0 hover:bg-white/10 transition-colors rounded-full" />
+                <div className="absolute top-full left-1/2 -translate-x-1/2 mt-4 opacity-0 group-hover/locket:opacity-100 transition-opacity pointer-events-none z-10">
+                  <div className="relative p-6 rounded-3xl border-2 border-white w-80"
+                    style={{ background: 'linear-gradient(135deg, #8B7355 0%, #6B5644 100%)' }}
+                  >
+                    <p className="text-white leading-relaxed text-sm">
+                      Track 3: Health & Wellness - Develop solutions for mental health, accessibility, and healthcare delivery.
+                    </p>
+                  </div>
+                </div>
               </div>
-            </div>
-          </motion.div>
 
-          {/* Glasses */}
-          <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
-            className="grid md:grid-cols-2 gap-16 items-center"
-          >
-            <div className="order-1">
-              <div className="relative p-8 rounded-3xl border-2 border-white"
-                style={{ background: 'linear-gradient(135deg, #8B7355 0%, #6B5644 100%)' }}
-              >
-                <p className="text-white leading-relaxed">
-                  Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum.
-                </p>
+              {/* Snake - Bottom Left */}
+              <div className="absolute bottom-[8%] left-[5%] w-[22%] h-[40%] cursor-pointer group/snake">
+                <div className="absolute inset-0 hover:bg-white/10 transition-colors rounded-full" />
+                <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-4 opacity-0 group-hover/snake:opacity-100 transition-opacity pointer-events-none z-10">
+                  <div className="relative p-6 rounded-3xl border-2 border-white w-80"
+                    style={{ background: 'linear-gradient(135deg, #8B7355 0%, #6B5644 100%)' }}
+                  >
+                    <p className="text-white leading-relaxed text-sm">
+                      Track 4: Sustainability - Build eco-friendly solutions addressing climate change and environmental conservation.
+                    </p>
+                  </div>
+                </div>
               </div>
-            </div>
-            <div className="flex justify-center order-2">
-              <img 
-                src={horcruxGlasses} 
-                alt="Glasses Horcrux" 
-                className="w-80 h-80 object-contain"
-              />
+
+              {/* Diadem - Bottom Center */}
+              <div className="absolute bottom-[15%] left-[35%] w-[30%] h-[35%] cursor-pointer group/diadem">
+                <div className="absolute inset-0 hover:bg-white/10 transition-colors" />
+                <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-4 opacity-0 group-hover/diadem:opacity-100 transition-opacity pointer-events-none z-10">
+                  <div className="relative p-6 rounded-3xl border-2 border-white w-80"
+                    style={{ background: 'linear-gradient(135deg, #8B7355 0%, #6B5644 100%)' }}
+                  >
+                    <p className="text-white leading-relaxed text-sm">
+                      Track 5: Social Impact - Create solutions for women's safety, community development, and social equality.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Cup - Bottom Right */}
+              <div className="absolute bottom-[8%] right-[8%] w-[22%] h-[40%] cursor-pointer group/cup">
+                <div className="absolute inset-0 hover:bg-white/10 transition-colors rounded-lg" />
+                <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-4 opacity-0 group-hover/cup:opacity-100 transition-opacity pointer-events-none z-10">
+                  <div className="relative p-6 rounded-3xl border-2 border-white w-80"
+                    style={{ background: 'linear-gradient(135deg, #8B7355 0%, #6B5644 100%)' }}
+                  >
+                    <p className="text-white leading-relaxed text-sm">
+                      Track 6: Open Innovation - Surprise us with your creativity! Build anything that makes a positive societal impact.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Glasses - Center Bottom */}
+              <div className="absolute bottom-[0%] left-[40%] w-[20%] h-[25%] cursor-pointer group/glasses">
+                <div className="absolute inset-0 hover:bg-white/10 transition-colors rounded-full" />
+                <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-4 opacity-0 group-hover/glasses:opacity-100 transition-opacity pointer-events-none z-10">
+                  <div className="relative p-6 rounded-3xl border-2 border-white w-80"
+                    style={{ background: 'linear-gradient(135deg, #8B7355 0%, #6B5644 100%)' }}
+                  >
+                    <p className="text-white leading-relaxed text-sm">
+                      Track 7: Accessibility - Design inclusive solutions that make technology accessible to people with disabilities.
+                    </p>
+                  </div>
+                </div>
+              </div>
             </div>
           </motion.div>
         </div>
