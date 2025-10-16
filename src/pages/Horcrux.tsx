@@ -5,13 +5,6 @@ import skyline1 from "@/assets/skyline-1.png";
 import skyline2 from "@/assets/skyline-2.png";
 import footsteps from "@/assets/footsteps.jpg";
 import horcruxItems from "@/assets/horcrux-items.png";
-import horcruxRing from "@/assets/horcrux-ring.jpg";
-import horcruxBook from "@/assets/horcrux-book.jpg";
-import horcruxLocket from "@/assets/horcrux-locket.jpg";
-import horcruxSnake from "@/assets/horcrux-snake.jpg";
-import horcruxCup from "@/assets/horcrux-cup.jpg";
-import horcruxDiadem from "@/assets/horcrux-diadem.jpg";
-import horcruxGlasses from "@/assets/horcrux-glasses.jpg";
 
 const Horcrux = () => {
   return (
